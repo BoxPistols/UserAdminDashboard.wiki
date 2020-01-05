@@ -1,0 +1,1 @@
+by https://github.com/syntacticsolutions/vue-component-basics
